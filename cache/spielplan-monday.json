@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-23T18:58:46",
+ "fetched": "2026-11-30T01:00:46",
  "matches": [
   {
    "dow": "Mo",
@@ -818,6 +818,22 @@
    "uid": "715995"
   },
   {
+   "dow": "So",
+   "date": "06.12.2026",
+   "time": "14:00",
+   "home": "C.F. España (1.L Futsal)",
+   "away": "ASI Audax-Friul (1.L Futsal)",
+   "competition": "",
+   "label": "",
+   "venue": "Schulhaus Bitzius - Schulhaus Bitzius, Bern",
+   "is_tournament": false,
+   "spielnummer": "717327",
+   "score": null,
+   "home_v": null,
+   "away_v": null,
+   "uid": "717327"
+  },
+  {
    "dow": "Sa",
    "date": "12.12.2026",
    "time": "15:30",
@@ -914,6 +930,38 @@
    "uid": "185369"
   },
   {
+   "dow": "Sa",
+   "date": "30.01.2027",
+   "time": "09:30",
+   "home": "C.F. España",
+   "away": "",
+   "competition": "Turnier",
+   "label": "Turnier Jun.F",
+   "venue": "",
+   "is_tournament": true,
+   "spielnummer": "",
+   "score": null,
+   "home_v": null,
+   "away_v": null,
+   "uid": "30.01.2027_09:30_C.F. E"
+  },
+  {
+   "dow": "Sa",
+   "date": "30.01.2027",
+   "time": "13:00",
+   "home": "C.F. España",
+   "away": "",
+   "competition": "Turnier",
+   "label": "Turnier Jun.E",
+   "venue": "",
+   "is_tournament": true,
+   "spielnummer": "",
+   "score": null,
+   "home_v": null,
+   "away_v": null,
+   "uid": "30.01.2027_13:00_C.F. E"
+  },
+  {
    "dow": "So",
    "date": "31.01.2027",
    "time": "15:30",
@@ -979,6 +1027,38 @@
   },
   {
    "dow": "So",
+   "date": "21.02.2027",
+   "time": "09:30",
+   "home": "C.F. España",
+   "away": "",
+   "competition": "Turnier",
+   "label": "Turnier Jun.F",
+   "venue": "",
+   "is_tournament": true,
+   "spielnummer": "",
+   "score": null,
+   "home_v": null,
+   "away_v": null,
+   "uid": "21.02.2027_09:30_C.F. E"
+  },
+  {
+   "dow": "So",
+   "date": "21.02.2027",
+   "time": "13:00",
+   "home": "C.F. España",
+   "away": "",
+   "competition": "Turnier",
+   "label": "Turnier Jun.E",
+   "venue": "",
+   "is_tournament": true,
+   "spielnummer": "",
+   "score": null,
+   "home_v": null,
+   "away_v": null,
+   "uid": "21.02.2027_13:00_C.F. E"
+  },
+  {
+   "dow": "So",
    "date": "28.02.2027",
    "time": "13:30",
    "home": "GS Italgrenchen (4.)",
@@ -1008,6 +1088,22 @@
    "home_v": null,
    "away_v": null,
    "uid": "712795"
+  },
+  {
+   "dow": "So",
+   "date": "07.03.2027",
+   "time": "14:00",
+   "home": "C.F. España (5.)",
+   "away": "FC Stettlen 08 (4.)",
+   "competition": "",
+   "label": "",
+   "venue": "Weissenstein - Kunstrasenfeld Weissenstein, Bern",
+   "is_tournament": false,
+   "spielnummer": "717141",
+   "score": null,
+   "home_v": null,
+   "away_v": null,
+   "uid": "717141"
   },
   {
    "dow": "Sa",
